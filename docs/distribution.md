@@ -1,12 +1,12 @@
 # Distribution formats
 
-## v0.1.0 candidate
+## v0.1.0
 
-The prepared deliverable is a source ZIP containing the two JS files, installer, tests, minimal protocol fixtures, documentation and MIT license. GitHub's source archives are another source distribution option after the approved tag exists. No `.midiremote` asset is included in this candidate.
+The source ZIP contains the two JS files, installer, tests, minimal protocol fixtures, documentation and MIT license. GitHub's source archives are another source distribution option for published tags. No `.midiremote` asset is included in this release.
 
 ## Native `.midiremote`
 
-Cubase supports **Export Script / Import Script**. Its official documentation describes `.midiremote` as a bundle that can contain scripts, mappings and supporting files. That establishes a supported distribution route; it does not establish that this candidate has already been exported or imported successfully.
+Cubase supports **Export Script / Import Script**. Its official documentation describes `.midiremote` as a bundle that can contain scripts, mappings and supporting files. That establishes a supported distribution route; it does not establish that this release has already been exported or imported successfully.
 
 For a future native asset:
 

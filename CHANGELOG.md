@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 — release candidate
+## 0.1.0
 
 Initial standalone public-source package of the existing SysEx-2 implementation.
 

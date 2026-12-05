@@ -2,7 +2,7 @@
 
 ## Release scope
 
-The proposed license is **MIT**, copyright holder **withgod**. It applies to this project's original driver, configuration, utilities, tests and documentation. The distribution contains no npm/pip dependency, downloaded third-party implementation, bundled SDK declaration, firmware, complete device preset or proprietary native package.
+The project license is **MIT**, copyright holder **withgod**. It applies to this project's original driver, configuration, utilities, tests and documentation. The distribution contains no npm/pip dependency, downloaded third-party implementation, bundled SDK declaration, firmware, complete device preset or proprietary native package.
 
 The controller traces and the minimal factory fixture describe numerical protocol facts. The fixture retains only the fields needed for mapping/tests and omits dump hashes, byte offsets, unknown padding and full binary exports. It is not firmware or an importable preset.
 
@@ -29,10 +29,10 @@ The [MIT text in cubase-mcu-midiremote](https://github.com/bjoluc/cubase-mcu-mid
 - Steinberg examples were used to check API usage; sample files and SDK declarations are not copied into this release.
 - No third-party artwork, fonts, songs, recordings, screenshots, firmware images or package-manager trees are included.
 
-## Review limits and publication gate
+## Review limits
 
 No incorporated GPL/LGPL or file-level copyleft component was identified in the file/import review. There is no package lockfile to match against a vulnerability database; this is not a claim of zero vulnerabilities in Cubase or the toolchains.
 
-The maintainer has approved the file set, MIT grant/copyright handle and preparation of a private review candidate. Private staging must meet the same content and identity standards as public distribution. Changing repository visibility or publishing the final release remains gated on independent review.
+The maintainer has approved the file set and MIT grant/copyright handle. Independent pre-release review has been completed. The license scope and review limits documented above apply to the source distribution.
 
 Sources: [OSI MIT license](https://opensource.org/license/mit), [GitHub licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository), [Steinberg API](https://steinbergmedia.github.io/midiremote_api_doc/).

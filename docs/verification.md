@@ -1,4 +1,4 @@
-# Verification status — v0.1.0 candidate
+# Verification status — v0.1.0
 
 ## Implementation preservation
 
@@ -11,7 +11,7 @@ The two runtime JS files, installer, utilities and existing test sources are byt
 
 The minimized factory fixture preserves the numerical fields and array positions consumed by the original tests. Full preset binaries, dump fingerprints, unknown padding and local byte-offset bookkeeping are not distributed.
 
-## Checks completed on the publication candidate
+## Checks completed for the source distribution
 
 | Check | Result |
 |---|---|
@@ -39,8 +39,8 @@ This is a user report, not independent certification or evidence that every phys
 - Bank-2 knob value interpretation and physical-slot correspondence are provisional.
 - Most bank-2 pad forms are inferred from factory data and the captured envelope, rather than individually captured.
 - SysEx Record/Thru leakage and selective consumption remain unverified.
-- No native `.midiremote` export/import round trip has been performed for this candidate.
+- No native `.midiremote` export/import round trip has been performed for this release.
 - Windows, USB routing, other Cubase editions and left/right MMC behavior are not validated. MMC candidates remain disabled.
-- This verification does not certify a public release. Device writes, firmware updates and native-package import testing were not performed. Private review staging is separate from the final public-visibility/release gate.
+- Device writes, firmware updates and native-package import testing were not performed. Verification is limited to the checks listed above.
 
 These limits are documented rather than requiring exhaustive per-control user testing before installation. See [mapping](midi-mapping.md), [provenance](provenance.md) and [distribution](distribution.md).
