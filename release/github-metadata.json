@@ -1,0 +1,23 @@
+{
+  "repository": "withgod/smk37pro-cubase",
+  "description": "Unofficial Bluetooth MIDI Remote script for M-VAVE SMK-37 PRO and Cubase: performance input, DAW controls, and documented SysEx mappings.",
+  "topics": [
+    "cubase",
+    "midi",
+    "midi-remote",
+    "bluetooth-midi",
+    "m-vave",
+    "smk37-pro",
+    "sysex",
+    "macos",
+    "javascript"
+  ],
+  "release": {
+    "tag": "v0.1.0",
+    "name": "v0.1.0 — SMK-37 PRO for Cubase",
+    "notes_file": "release/v0.1.0.md",
+    "draft": true,
+    "prerelease": false
+  },
+  "status": "Approved for private review staging with future-public content standards. Public visibility and final release publication await independent review."
+}
